@@ -9,7 +9,7 @@ description: "다른 관점의 코드로 드로잉하기"
 categories: ["projects"]
 tags: []
 ---
-![](/img/2langs/2langs_top.png "Two Languages")
+![](/img/2langs/two_languages.png "Two Languages")
 
 # 코딩어에 대한 감각
  * 컴퓨터에서 쓰이는 코딩어에 대해 사람들은 특정한 감각을 갖고 있다.
